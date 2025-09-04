@@ -1,0 +1,23 @@
+body{
+    display: flex;
+    justify-content: center;
+}
+
+.container{
+margin-top: 80px;
+}
+
+#inputTxt{
+    width: 300px;
+    height: 40px;
+    padding-left: 20px;
+}
+
+#guessbtn{
+    background-color: aquamarine;
+    width: 100px;
+    height: 47px;
+    border: none;
+    border-radius: 5px;
+    font-size: 17px;
+}
